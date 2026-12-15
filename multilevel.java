@@ -1,39 +1,61 @@
 import java.io.*;
 
-class myclass1 {
-  public int a, b, c;
+class class1{
 
-  public void initialize() {
-    a = 100;
-    b = 50;
-  }
+	public int a,b,c;
+	
+	public void initialise() {
+		
+		a=1210;
+		b=212;
 
-  public void addition() {
-    c = a + b;
-    System.out.println("Addition ans: " + c);
-  }
+		}
+	public void addition() {
+		c = a+b;
+		System.out.println("Addition ans : "+c);
+
+		}
 }
 
-class myclass2 extends myclass1 {
-  public void subtraction() {
-    c = a - b;
-    System.out.println("Subtraction ans: " + c);
-  }
+class class2 extends class1{
+	
+	public void substraction() {
+		c=a-b;
+		System.out.println("Substraction ans : "+c);
+		
+
+		}
+
+
+	}
+
+class class3 extends class2{
+
+	public void multiplication(){
+		c=a*b;
+		System.out.println("Multiplication ans : "+c);
+		
+
+	}
+
+
+}
+	
+class multiLevel{
+
+	public static void main(String [] args){
+
+	class3 obj = new class3();
+	obj.initialise();
+	obj.addition();
+	obj.substraction();
+	obj.multiplication();
+
+
+	}
+	
+
+
+
 }
 
-class myclass3 extends myclass2 {
-  public void multiplication() {
-    c = a * b;
-    System.out.println("Multiplication ans: " + c);
-  }
-}
-
-class multilevel {
-  public static void main(String[] args) {
-    myclass3 m3 = new myclass3();
-    m3.initialize();
-    m3.addition();
-    m3.subtraction();
-    m3.multiplication();
-  }
-}
